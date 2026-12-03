@@ -1,22 +1,22 @@
 /* ===== Tokens ===== */
 :root {
-  --ink: #0f2e2f;
-  --ink-light: #3b4a47;
-  --ink-muted: #75705f;
-  --bg: #f3ebde;
-  --bg-alt: #e9dcc7;
-  --surface: #fbf7f0;
-  --border: #dccdb4;
-  --accent: #024950;
-  --accent-bg: #e1e6dc;
-  --accent-dark: #003135;
-  --orange: #964734;
-  --orange-bg: #f1dfd3;
-  --teal: #0a7f88;
-  --teal-bg: #dcebe6;
-  --shadow-sm: 0 1px 3px rgba(74, 52, 28, .08);
-  --shadow-md: 0 4px 16px rgba(74, 52, 28, .10);
-  --shadow-lg: 0 10px 32px rgba(74, 52, 28, .14);
+  --ink: #1f3a2b;
+  --ink-light: #3b5446;
+  --ink-muted: #687b6d;
+  --bg: #f1f5ee;
+  --bg-alt: #e3ecdd;
+  --surface: #ffffff;
+  --border: #d3dfcc;
+  --accent: #3f7a45;
+  --accent-bg: #e2efdf;
+  --accent-dark: #2c5a32;
+  --orange: #9a5136;
+  --orange-bg: #f4e7e0;
+  --teal: #2d7a72;
+  --teal-bg: #ddefec;
+  --shadow-sm: 0 1px 3px rgba(31, 58, 43, .07);
+  --shadow-md: 0 4px 16px rgba(31, 58, 43, .09);
+  --shadow-lg: 0 10px 32px rgba(31, 58, 43, .13);
   --radius: 12px;
   --font: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
@@ -24,20 +24,20 @@
   --maxw: 1000px;
 }
 [data-theme="dark"] {
-  --ink: #f0e6d6;
-  --ink-light: #d3c7b4;
-  --ink-muted: #a39a88;
-  --bg: #002a2e;
-  --bg-alt: #00252a;
-  --surface: #003439;
-  --border: #154d52;
-  --accent: #afdde5;
-  --accent-bg: #024950;
-  --accent-dark: #e0f2f5;
-  --orange: #e3a184;
-  --orange-bg: #3d2a22;
-  --teal: #5fcdd5;
-  --teal-bg: #07464c;
+  --ink: #e8f0e4;
+  --ink-light: #c3d3bf;
+  --ink-muted: #93a690;
+  --bg: #13221a;
+  --bg-alt: #172a20;
+  --surface: #1c3226;
+  --border: #2c4a38;
+  --accent: #8fc98a;
+  --accent-bg: #24442d;
+  --accent-dark: #c6e6c1;
+  --orange: #e0a080;
+  --orange-bg: #3b2a22;
+  --teal: #7fcfc5;
+  --teal-bg: #1d3f3b;
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, .3);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, .3);
   --shadow-lg: 0 10px 32px rgba(0, 0, 0, .4);
@@ -240,7 +240,7 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
   border-left: 4px solid var(--border);
 }
 .pub[data-topic="pain"] { border-left-color: var(--orange); }
-.pub[data-topic="cupping"] { border-left-color: #0fa4af; }
+.pub[data-topic="cupping"] { border-left-color: var(--teal); }
 .pub[data-topic="neuro"] { border-left-color: var(--accent); }
 .pub[data-topic="ai"] { border-left-color: #8b5cf6; }
 .pub:hover { box-shadow: var(--shadow-md); }
@@ -321,7 +321,7 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 
 /* ===== Footer ===== */
 .footer { background: var(--ink); color: var(--bg); padding: 2.5rem 2rem 1.5rem; }
-[data-theme="dark"] .footer { background: #001d20; color: var(--ink); }
+[data-theme="dark"] .footer { background: #0e1a13; color: var(--ink); }
 .footer-inner { max-width: var(--maxw); margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem; align-items: center; }
 .footer-name { font-weight: 800; font-size: 1.1rem; }
 .footer-sub { font-size: .85rem; opacity: .7; }
@@ -342,8 +342,8 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 
 
 /* ===== Research atlas ===== */
-:root { --purple: #6b5b95; --purple-bg: #e9e2ec; --skin-a: #fbf6ee; --skin-b: #efe3d0; --skin-c: #dcc8a8; --muscle: rgba(90, 62, 30, .2); --xray: rgba(150, 71, 52, .5); --grid: rgba(150, 71, 52, .07); --hint: rgba(90, 62, 30, .18); }
-[data-theme="dark"] { --purple: #c3b5e6; --purple-bg: #2d2a45; --skin-a: #0b4a51; --skin-b: #063e44; --skin-c: #023338; --muscle: rgba(240, 230, 214, .15); --xray: rgba(227, 161, 132, .55); --grid: rgba(175, 221, 229, .06); --hint: rgba(240, 230, 214, .14); }
+:root { --purple: #6b5b95; --purple-bg: #ebe7f2; --skin-a: #f7faf4; --skin-b: #e3eedd; --skin-c: #c3d8b9; --muscle: rgba(31, 58, 43, .18); --xray: rgba(154, 81, 54, .45); --grid: rgba(63, 122, 69, .07); --hint: rgba(31, 58, 43, .16); }
+[data-theme="dark"] { --purple: #c3b5e6; --purple-bg: #2d2a45; --skin-a: #2b4d35; --skin-b: #22402c; --skin-c: #1a3523; --muscle: rgba(232, 240, 228, .15); --xray: rgba(224, 160, 128, .5); --grid: rgba(143, 201, 138, .06); --hint: rgba(232, 240, 228, .14); }
 .atlas {
   display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 1.5rem;
   background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
@@ -488,7 +488,18 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 .hero-text h1 em { font-weight: 500; }
 .section-head h2 { font-weight: 600; font-size: 1.85rem; }
 .nav-logo { font-weight: 600; }
-.footer { background: #0f2e2f; color: #f0e6d6; }
+.footer { background: #1f3a2b; color: #eef4ea; }
+
+
+/* sage green accents */
+.hero { background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg) 70%); }
+.social-pill.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.social-pill.primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+[data-theme="dark"] .social-pill.primary, [data-theme="dark"] .social-pill.primary:hover { color: #13221a; }
+.chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+[data-theme="dark"] .chip.active { color: #13221a; }
+.hero-text h1 em { color: var(--accent); }
+.section-head h2::before { background: var(--accent); }
 
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
