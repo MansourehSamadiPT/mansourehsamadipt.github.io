@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mansoureh Samadi, PT | PhD Candidate, UIUC</title>
+  <meta name="description" content="Mansoureh Samadi, PT: Ph.D. student in Kinesiology at the University of Illinois Urbana-Champaign and licensed physiotherapist. Research on chronic pain, motor imagery, fNIRS and EMG biosignals, and AI in rehabilitation.">
+  <meta property="og:title" content="Mansoureh Samadi, PT">
+  <meta property="og:description" content="Chronic pain, motor imagery, neuromuscular and hemodynamic biosignals, and AI in rehabilitation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mansourehsamadipt.github.io/">
+  <meta name="theme-color" content="#13294b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // set theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">Mansoureh Samadi<span>,</span> PT</a>
+    <ul class="nav-links">
+      <li><a href="#news">News</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#presentations">Presentations</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#clinical">Clinical</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#news">News</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#presentations">Presentations</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#awards">Awards</a>
+    <a href="#service">Service</a>
+    <a href="#clinical">Clinical</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <svg class="hero-signal" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="sig sig-a" d="M0,70 C60,70 80,40 120,40 C160,40 170,85 210,85 C250,85 260,55 300,55 C340,55 350,72 390,72 L430,72 L440,20 L452,110 L462,60 L480,72 C540,72 560,38 600,38 C640,38 650,88 690,88 C730,88 740,52 780,52 C820,52 830,72 870,72 L910,72 L920,25 L932,105 L942,62 L960,72 C1020,72 1040,42 1080,42 C1120,42 1140,70 1200,70"/>
+    <path class="sig sig-b" d="M0,80 C80,80 100,60 160,60 C220,60 240,95 300,95 C360,95 380,62 440,62 C500,62 520,92 580,92 C640,92 660,58 720,58 C780,58 800,96 860,96 C920,96 940,60 1000,60 C1060,60 1080,84 1200,84"/>
+  </svg>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">PhD in Kinesiology · Doctor of Physical Therapy (DPT) Candidate</p>
+      <h1>Hi, I'm <em>Mansoureh Samadi</em>, PT</h1>
+      <div class="hero-subtitle">
+        <p>I am a Ph.D. student in Kinesiology at the <a href="https://ahs.illinois.edu/health-kinesiology" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>, working in the Rehabilitation Engineering and Research Lab with <strong>Dr. Yih-Kuen Jan</strong>, and a licensed physiotherapist.</p>
+        <p>My research looks at <strong>chronic pain</strong> from both ends of the nervous system: <strong>central</strong> modulation through motor imagery and <strong>peripheral</strong> modulation through exercise. I measure what changes with <strong>fNIRS</strong>, <strong>surface EMG</strong>, and <strong>laser Doppler flowmetry</strong>. I also study how <strong>large language models</strong> can be used safely in rehabilitation and exercise prescription.</p>
+        <p>I am also completing a Doctor of Physical Therapy at <a href="https://www.arcadia.edu/" target="_blank" rel="noopener">Arcadia University</a>, and earned my B.Sc. in Physiotherapy at <a href="https://en.tums.ac.ir/" target="_blank" rel="noopener">Tehran University of Medical Sciences</a>.</p>
+      </div>
+      <div class="hero-tags">
+        <span class="tag blue">Chronic Pain</span>
+        <span class="tag orange">Motor Imagery</span>
+        <span class="tag teal">fNIRS &amp; EMG</span>
+        <span class="tag blue">Hemodynamics</span>
+        <span class="tag orange">AI in Rehabilitation</span>
+      </div>
+      <div class="social-row">
+        <a class="social-pill primary" href="mailto:msamadi2@illinois.edu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email</a>
+        <a class="social-pill" href="https://scholar.google.com/citations?user=0OcpYe4AAAAJ&amp;hl=en" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>Scholar</a>
+        <a class="social-pill" href="https://www.linkedin.com/in/mansoureh-samadi-93628320b/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        <a class="social-pill" href="https://orcid.org/0000-0002-9402-3822" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zM7.37 18.5H5.5V8.65h1.87v9.85zM6.44 7.63a1.09 1.09 0 1 1 0-2.18 1.09 1.09 0 0 1 0 2.18zM18.6 13.6c0 2.84-2.03 4.9-5.07 4.9H9.62V8.65h3.9c3.04 0 5.08 2.07 5.08 4.95zm-1.95 0c0-2.06-1.3-3.27-3.27-3.27h-1.9v6.5h1.9c1.97 0 3.27-1.2 3.27-3.23z"/></svg>ORCID</a>
+        <a class="social-pill" href="https://github.com/mansourehsamadipt" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>GitHub</a>
+        <a class="social-pill" id="cvLink" href="assets/Mansoureh_Samadi_CV.pdf" target="_blank" rel="noopener" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>CV</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-frame">
+        <img src="assets/photo.jpg" alt="Mansoureh Samadi" onerror="this.remove()">
+        <div class="photo-placeholder">MS</div>
+      </div>
+      <div class="photo-caption">Urbana-Champaign, IL</div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-num" data-count="10">10</span><span class="stat-label">peer-reviewed articles</span></div>
+    <div class="stat"><span class="stat-num" data-count="5">5</span><span class="stat-label">conference presentations</span></div>
+    <div class="stat"><span class="stat-num" data-count="12">12</span><span class="stat-label">courses as TA</span></div>
+    <div class="stat"><span class="stat-num" data-count="4">4</span><span class="stat-label">years in clinical practice</span></div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ NEWS ============ -->
+<section id="news" class="section">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>News</h2>
+      <p class="section-sub">Recent updates</p>
+    </div>
+    <ul class="news-list">
+      <li><time>Nov 2026</time><span>Revision submitted for <em>Scenario-based applications of large language models in physiotherapy</em> to <strong>Health Care Science</strong>.</span></li>
+      <li><time>Oct 2026</time><span>Poster at the <strong>Health and Kinesiology Research Symposium</strong>, UIUC, comparing Gemini 2.5 and ChatGPT-4o exercise plans for type 2 diabetes.</span></li>
+      <li><time>Oct 2026</time><span>Oral presentation at the <strong>ACRM 103rd Annual Fall Conference</strong> in Washington, DC, supported by ACRM (NIDILRR) and HK graduate travel awards.</span></li>
+      <li><time>Jun 2026</time><span>Paper on LLM-generated exercise plans for type 2 diabetes accepted in <strong>Medicine Advances</strong>.</span></li>
+      <li><time>May 2026</time><span>Poster at the <strong>ACSM Annual Meeting</strong> in Salt Lake City; abstract published in <em>Medicine &amp; Science in Sports &amp; Exercise</em>.</span></li>
+      <li><time>May 2026</time><span>Started the Doctor of Physical Therapy program at <strong>Arcadia University</strong>.</span></li>
+      <li><time>2026</time><span>Received the <strong>David M. Jahn Scholarship</strong>, Department of Health and Kinesiology.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section id="research" class="section alt">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Research</h2>
+      <p class="section-sub">Four threads that run through my work. Click one to see the related papers.</p>
+    </div>
+    <div class="themes">
+      <button class="theme-card" data-jump="pain">
+        <div class="theme-icon orange">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-1.04z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-1.04z"/></svg>
+        </div>
+        <h3>Chronic pain &amp; motor imagery</h3>
+        <p>Central and peripheral modulation of chronic low back pain: motor imagery versus bridging exercise, measured with fNIRS and surface EMG. Also mental practice for neck pain and objective pain assessment.</p>
+        <span class="theme-count" data-theme-count="pain"></span>
+      </button>
+      <button class="theme-card" data-jump="cupping">
+        <div class="theme-icon teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h3>Hemodynamics &amp; cupping therapy</h3>
+        <p>How negative pressure changes blood flow and oxygenation in muscle, using near-infrared spectroscopy, wavelet coherence, and complexity and fractal analyses.</p>
+        <span class="theme-count" data-theme-count="cupping"></span>
+      </button>
+      <button class="theme-card" data-jump="neuro">
+        <div class="theme-icon blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+        </div>
+        <h3>Neuromuscular function</h3>
+        <p>Handgrip exercise, muscle fatigue, intermuscular coordination (EMG-EMG coherence), and blood pressure responses, including in young adults with cerebral palsy.</p>
+        <span class="theme-count" data-theme-count="neuro"></span>
+      </button>
+      <button class="theme-card" data-jump="ai">
+        <div class="theme-icon orange">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        </div>
+        <h3>AI in rehabilitation</h3>
+        <p>Quality and safety of exercise plans written by large language models, checked against clinical guidelines, and practical scenarios for LLMs in physiotherapy.</p>
+        <span class="theme-count" data-theme-count="ai"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<section id="publications" class="section">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Publications</h2>
+      <p class="section-sub">See <a href="https://scholar.google.com/citations?user=0OcpYe4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> for citations. <span class="me-key">Samadi, M.</span> marks my name.</p>
+    </div>
+
+    <!-- ===== Research atlas: papers mapped onto the body ===== -->
+    <div class="atlas" id="atlas">
+      <div class="atlas-stage">
+        <div class="atlas-head">
+          <span class="atlas-kicker">Research atlas</span>
+          <span class="atlas-hint">Tap a pulsing point to see the work done there</span>
+        </div>
+        <div class="atlas-figure" id="atlasFigure">
+          <svg class="body-svg" viewBox="0 0 400 640" aria-hidden="true">
+            <defs>
+              <pattern id="ecgGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M20 0H0V20" fill="none" class="grid-line"/>
+              </pattern>
+              <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" class="body-stop-a"/>
+                <stop offset="1" class="body-stop-b"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="640" fill="url(#ecgGrid)" class="grid-bg"/>
+            <g class="body" fill="url(#bodyGrad)" stroke="url(#bodyGrad)" stroke-linecap="round" stroke-linejoin="round">
+              <!-- legs -->
+              <path d="M172 372 L164 500" stroke-width="44"/>
+              <path d="M164 500 L160 598" stroke-width="32"/>
+              <path d="M228 372 L236 500" stroke-width="44"/>
+              <path d="M236 500 L240 598" stroke-width="32"/>
+              <ellipse cx="152" cy="616" rx="24" ry="10" stroke="none"/>
+              <ellipse cx="248" cy="616" rx="24" ry="10" stroke="none"/>
+              <!-- arms -->
+              <path d="M136 166 L110 274" stroke-width="30"/>
+              <path d="M110 274 L94 372" stroke-width="25"/>
+              <path d="M264 166 L290 274" stroke-width="30"/>
+              <path d="M290 274 L306 372" stroke-width="25"/>
+              <circle cx="90" cy="394" r="15" stroke="none"/>
+              <circle cx="310" cy="394" r="15" stroke="none"/>
+              <!-- torso -->
+              <path stroke="none" d="M142 146 Q200 134 258 146 Q284 154 282 192 L268 296 Q262 326 260 348 L266 384 Q200 404 134 384 L140 348 Q138 326 132 296 L118 192 Q116 154 142 146 Z"/>
+              <!-- neck + head -->
+              <rect x="185" y="104" width="30" height="44" rx="12" stroke="none"/>
+              <ellipse cx="200" cy="68" rx="38" ry="46" stroke="none"/>
+            </g>
+            <!-- anatomical hints -->
+            <g class="body-hint">
+              <path d="M178 50 Q186 34 200 40 Q214 32 222 48 Q232 58 222 70 Q212 78 200 72 Q188 80 178 70 Q168 60 178 50 Z"/>
+              <path d="M200 40 L200 72"/>
+              <path d="M200 152 L200 376" stroke-dasharray="3 7" stroke-width="3"/>
+              <path d="M152 520 Q160 548 158 580" />
+              <path d="M248 520 Q240 548 242 580" />
+              <path d="M96 300 Q100 330 98 360" />
+              <path d="M304 300 Q300 330 302 360" />
+            </g>
+            <!-- link from AI node -->
+            <path class="ai-link" d="M338 118 Q300 150 238 92"/>
+          </svg>
+          <!-- hotspots are injected by main.js -->
+        </div>
+        <div class="atlas-legend">
+          <span><i class="dot pain"></i>Pain &amp; motor imagery</span>
+          <span><i class="dot cupping"></i>Hemodynamics &amp; cupping</span>
+          <span><i class="dot neuro"></i>Neuromuscular</span>
+          <span><i class="dot ai"></i>AI in rehab</span>
+        </div>
+      </div>
+
+      <div class="atlas-panel" id="atlasPanel" aria-live="polite">
+        <div class="ap-top">
+          <div>
+            <div class="ap-region" id="apRegion"></div>
+            <h3 class="ap-title" id="apTitle"></h3>
+          </div>
+          <div class="ap-nav">
+            <button class="icon-btn" id="apPrev" aria-label="Previous region"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <button class="icon-btn" id="apNext" aria-label="Next region"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+          </div>
+        </div>
+        <svg class="ap-signal" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path id="apWave" d=""/></svg>
+        <p class="ap-summary" id="apSummary"></p>
+        <div class="ap-methods" id="apMethods"></div>
+        <div class="ap-papers" id="apPapers"></div>
+      </div>
+    </div>
+
+    <h3 class="pub-group-title list-title">Full list</h3>
+    <div class="filters" role="tablist" aria-label="Filter publications by topic">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="pain">Pain &amp; motor imagery</button>
+      <button class="chip" data-filter="cupping">Hemodynamics &amp; cupping</button>
+      <button class="chip" data-filter="neuro">Neuromuscular</button>
+      <button class="chip" data-filter="ai">AI in rehab</button>
+    </div>
+
+    <h3 class="pub-group-title">Peer-reviewed articles</h3>
+    <ol class="pubs" id="pubList">
+      <li class="pub" data-topic="ai">
+        <div class="pub-main">
+          <div class="pub-title">Quality and safety of large language model-generated exercise plans for individuals with type 2 diabetes mellitus: A comparative evaluation of ChatGPT-4o and Gemini 2.5 Flash against clinical guidelines</div>
+          <div class="pub-authors"><b>Samadi, M.</b>, Dabirian, N., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Medicine Advances</span> · 2026 <span class="badge first">First author</span> <span class="badge new">In press</span></div>
+        </div>
+      </li>
+      <li class="pub" data-topic="cupping">
+        <div class="pub-main">
+          <div class="pub-title">Time-frequency, complexity, and fractal analyses of hemoglobin and deoxyhemoglobin responses to quantify mechanisms of actions of cupping therapy</div>
+          <div class="pub-authors">Dabirian, N., <b>Samadi, M.</b>, Babaniamansour, A., Li, Y., Hernandez, M. E., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Entropy</span>, 28(6), 597 · 2026</div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.3390/e28060597" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+      <li class="pub" data-topic="neuro">
+        <div class="pub-main">
+          <div class="pub-title">Influences of modes and intensities of handgrip exercise on neuromuscular fatigue in young adults with cerebral palsy</div>
+          <div class="pub-authors">Paskali, E., Guo, J., Mo, P.-C., Huang, L., <b>Samadi, M.</b>, Elliott, J., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Research in Developmental Disabilities</span>, 105363 · 2026</div>
+        </div>
+      </li>
+      <li class="pub" data-topic="neuro">
+        <div class="pub-main">
+          <div class="pub-title">Effects of the intensity, duration, and muscle mass of isometric handgrip exercise on neuromuscular fatigue and post-exercise blood pressure responses: A crossover study</div>
+          <div class="pub-authors">Wang, J., Zhang, C., Guo, J., <b>Samadi, M.</b>, &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Health Science Reports</span> · 2026</div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.1002/hsr2.72551" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+      <li class="pub" data-topic="neuro">
+        <div class="pub-main">
+          <div class="pub-title">Effects of handgrip contraction modes on intermuscular coordination quantified by wavelet-based EMG-EMG coherence between 2 and 300 Hz</div>
+          <div class="pub-authors">Liao, F., Huang, L., Mo, P.-C., <b>Samadi, M.</b>, Kelhofer, N., Tu, T., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Medical &amp; Biological Engineering &amp; Computing</span> · 2025</div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.1007/s11517-025-03350-w" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+      <li class="pub" data-topic="cupping">
+        <div class="pub-main">
+          <div class="pub-title">Effects of negative pressure of four-cup cupping therapy on hemodynamic responses of the gastrocnemius</div>
+          <div class="pub-authors"><b>Samadi, M.</b>, Huang, L., Mo, P.-C., Hernandez, M., Hung, I. Y.-J., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Journal of Bodywork and Movement Therapies</span> · 2025 <span class="badge first">First author</span></div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.1016/j.jbmt.2025.01.024" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+      <li class="pub" data-topic="cupping">
+        <div class="pub-main">
+          <div class="pub-title">Wavelet phase coherence analysis of oxyhemoglobin and deoxyhemoglobin oscillations to investigate the relationship between cups of cupping therapy</div>
+          <div class="pub-authors">Huang, L., Mo, P.-C., <b>Samadi, M.</b>, Shen, W.-C., Yu, H., Hernandez, M., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Journal of Biophotonics</span> · 2025</div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.1002/jbio.202400337" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+      <li class="pub" data-topic="pain">
+        <div class="pub-main">
+          <div class="pub-title">Effects of mental practice on pain, functionality, and quality of life in individuals with chronic neck pain: A systematic review</div>
+          <div class="pub-authors"><b>Samadi, M.</b>, &amp; Malmir, K.</div>
+          <div class="pub-meta"><span class="venue">Complementary Therapies in Clinical Practice</span>, 50 · 2023 <span class="badge first">First author</span></div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.1016/j.ctcp.2022.101690" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+      <li class="pub" data-topic="pain">
+        <div class="pub-main">
+          <div class="pub-title">Investigating the reliability of ultrasonography measurements of masticatory muscles in subjects with and without temporomandibular disorders: An intra-rater reliability study</div>
+          <div class="pub-authors">Alizadeh, L., Rezaie, K., Sobhani, V., Amiri, A., <b>Samadi, M.</b>, Shakeri, H., &amp; Salehi, S.</div>
+          <div class="pub-meta"><span class="venue">Journal of Modern Rehabilitation</span>, 17(4) · 2023</div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.18502/jmr.v17i4.13896" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+      <li class="pub" data-topic="pain">
+        <div class="pub-main">
+          <div class="pub-title">A new approach to evaluate musculoskeletal pain</div>
+          <div class="pub-authors">Motaqi, M., <b>Samadi, M.</b>, Ghanjal, A., &amp; Afrand, M.</div>
+          <div class="pub-meta"><span class="venue">International Journal of Musculoskeletal Pain Prevention</span>, 7(4), 781–787 · 2022</div>
+        </div>
+        <div class="pub-links"><a class="btn-sm" href="https://doi.org/10.22034/ijmpp.7.4.781" target="_blank" rel="noopener">DOI</a></div>
+      </li>
+    </ol>
+
+    <h3 class="pub-group-title">Under review</h3>
+    <ol class="pubs">
+      <li class="pub" data-topic="ai">
+        <div class="pub-main">
+          <div class="pub-title">Scenario-based applications of large language models in physiotherapy: A practice-oriented perspective</div>
+          <div class="pub-authors"><b>Samadi, M.</b>, Chang, K. C.-C., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Health Care Science</span> <span class="badge first">First author</span> <span class="badge review">Revision submitted</span></div>
+        </div>
+      </li>
+      <li class="pub" data-topic="cupping">
+        <div class="pub-main">
+          <div class="pub-title">Spatio-temporal vascular coordination framework for mechanistic investigation of cupping therapy using multichannel near-infrared spectroscopy</div>
+          <div class="pub-authors">Dabirian, N., Dong, Y., <b>Samadi, M.</b>, Huang, P., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">IEEE Access</span> <span class="badge review">Under review</span></div>
+        </div>
+      </li>
+    </ol>
+
+    <h3 class="pub-group-title">Published abstract</h3>
+    <ol class="pubs">
+      <li class="pub" data-topic="ai">
+        <div class="pub-main">
+          <div class="pub-title">Comparisons between Gemini 2.5 and ChatGPT-4o to evaluate exercise plan quality for type 2 diabetes</div>
+          <div class="pub-authors"><b>Samadi, M.</b>, Dabirian, N., &amp; Jan, Y.-K.</div>
+          <div class="pub-meta"><span class="venue">Medicine &amp; Science in Sports &amp; Exercise</span>, abstract 2341 · 2026</div>
+        </div>
+      </li>
+    </ol>
+    <p class="note-muted">Plus several manuscripts in preparation on assessment tool development (EISA 2.0), back muscle function after spinal surgery, skin perfusion in diabetes, and biomechanics in wheelchair athletes.</p>
+  </div>
+</section>
+
+<!-- ============ PRESENTATIONS ============ -->
+<section id="presentations" class="section alt">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Presentations</h2>
+      <p class="section-sub">Conference talks and posters</p>
+    </div>
+    <div class="pres-grid">
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-year">Oct 2026</span></div>
+        <h3>Comparisons between Gemini 2.5 and ChatGPT-4o to evaluate exercise plan quality for type 2 diabetes</h3>
+        <p class="pres-venue">Health and Kinesiology Research Symposium, UIUC</p>
+      </article>
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-type oral">Oral</span><span class="pres-year">Oct 2026</span></div>
+        <h3>Content validation of the Electronic Instrumental Activities of Daily Living Satisfaction Assessment for people with disabilities</h3>
+        <p class="pres-venue">ACRM 103rd Annual Fall Conference · Washington, DC</p>
+      </article>
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-year">May 2026</span></div>
+        <h3>Comparisons between Gemini 2.5 and ChatGPT-4o to evaluate exercise plan quality for type 2 diabetes</h3>
+        <p class="pres-venue">American College of Sports Medicine (ACSM) Annual Meeting · Salt Lake City, UT</p>
+      </article>
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-year">Aug 2025</span></div>
+        <h3>Hemodynamic responses of the gastrocnemius to four-cup cupping therapy at varying negative pressures</h3>
+        <p class="pres-venue">American Society of Biomechanics (ASB) · Pittsburgh, PA</p>
+      </article>
+      <article class="pres-card">
+        <div class="pres-top"><span class="pres-type poster">Poster</span><span class="pres-year">May 2025</span></div>
+        <h3>The role of large language models in enhancing physiotherapy services: A review</h3>
+        <p class="pres-venue">ACRM RehabWeek 2025 · Chicago, IL</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEACHING ============ -->
+<section id="teaching" class="section">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Teaching</h2>
+      <p class="section-sub">Graduate Teaching Assistant, Department of Health and Kinesiology, UIUC · Aug 2023 – present</p>
+    </div>
+    <div class="course-grid">
+      <div class="course"><span class="code">HK 302</span><span class="name">Disability in American Society</span><span class="terms">6 terms, Spring 2024 – Fall 2026</span></div>
+      <div class="course"><span class="code">HK 154</span><span class="name">Physical Activity, Nutrition, and Health</span><span class="terms">Fall 2024, Fall 2025, Spring 2026, Fall 2026</span></div>
+      <div class="course"><span class="code">HK 200</span><span class="name">Mental Health Issues</span><span class="terms">Fall 2026</span></div>
+      <div class="course"><span class="code">HK 171</span><span class="name">Survey of Interdisciplinary Health</span><span class="terms">Fall 2024, Fall 2025</span></div>
+      <div class="course"><span class="code">HK 243 / KIN 249</span><span class="name">Sport and Modern Society</span><span class="terms">Spring 2024, Spring 2025</span></div>
+      <div class="course"><span class="code">HK 111 / CHLH 101</span><span class="name">Introduction to Public Health</span><span class="terms">Spring 2024, Fall 2024</span></div>
+      <div class="course"><span class="code">HK 271 / IHLT 232</span><span class="name">Health Equity in the United States</span><span class="terms">Summer 2024, Fall 2025</span></div>
+      <div class="course"><span class="code">HK 208</span><span class="name">Introduction to Medical Ethics</span><span class="terms">Spring 2025</span></div>
+      <div class="course"><span class="code">HK 141</span><span class="name">Contemporary Issues in Sport</span><span class="terms">Fall 2024</span></div>
+      <div class="course"><span class="code">HK 204</span><span class="name">Drug Use and Abuse</span><span class="terms">Fall 2024</span></div>
+      <div class="course"><span class="code">CHLH 206</span><span class="name">Human Sexuality</span><span class="terms">Fall 2023</span></div>
+      <div class="course"><span class="code">KIN 108</span><span class="name">Stress Management</span><span class="terms">Fall 2023</span></div>
+    </div>
+    <div class="teach-extra">
+      <p><strong>Undergraduate Teaching Assistant</strong>, Tehran University of Medical Sciences, 2018 – 2020: Electrotherapy and Manual Muscle Testing.</p>
+      <p><strong>Teaching Assistant for a Visiting Scholar</strong>, College of ACES, UIUC, Summer 2025.</p>
+      <p><strong>Teaching in the Professoriate</strong> certificate, CITL, UIUC, 2024.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AWARDS ============ -->
+<section id="awards" class="section alt">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Awards &amp; Fellowships</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-date">2026</div><div class="tl-body"><strong>ACRM Annual Conference Travel Award</strong><span>Funded by the National Institute on Disability, Independent Living, and Rehabilitation Research (NIDILRR)</span></div></div>
+      <div class="tl-item"><div class="tl-date">2026</div><div class="tl-body"><strong>Graduate Travel Award</strong><span>Department of Health and Kinesiology, UIUC, for the ACRM Annual Conference</span></div></div>
+      <div class="tl-item"><div class="tl-date">2026</div><div class="tl-body"><strong>David M. Jahn Scholarship</strong><span>Department of Health and Kinesiology, UIUC</span></div></div>
+      <div class="tl-item"><div class="tl-date">2024 – 2027</div><div class="tl-body"><strong>University Block Grant Fellowship</strong><span>University of Illinois Urbana-Champaign</span></div></div>
+      <div class="tl-item"><div class="tl-date">2025, 2026</div><div class="tl-body"><strong>University Travel Award for Conference</strong><span>University of Illinois Urbana-Champaign</span></div></div>
+      <div class="tl-item"><div class="tl-date">2025</div><div class="tl-body"><strong>President's Research in Diversity Travel Assistance (PRDTA)</strong><span>University of Illinois Urbana-Champaign</span></div></div>
+      <div class="tl-item"><div class="tl-date">2023 – 2028</div><div class="tl-body"><strong>Full scholarship, Ph.D. in Kinesiology</strong><span>University of Illinois Urbana-Champaign; equipment grant, 2023</span></div></div>
+      <div class="tl-item"><div class="tl-date">2016</div><div class="tl-body"><strong>Top 0.25% in the national university entrance exam</strong><span>Iran; full scholarship for the B.Sc. in Physiotherapy from the Ministry of Science, Research and Technology</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE ============ -->
+<section id="service" class="section">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Service &amp; Mentoring</h2>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h3 class="card-title">Peer review</h3>
+        <ul class="plain">
+          <li><strong>Scientific Reports</strong> <span class="muted">· 2026</span></li>
+          <li><strong>Journal of Bodywork and Movement Therapies</strong> (Elsevier) <span class="muted">· 2025 – 2026</span></li>
+          <li><strong>Assistive Technology</strong> (Taylor &amp; Francis) <span class="muted">· 2024, 2026</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Committees &amp; mentoring</h3>
+        <ul class="plain">
+          <li><strong>Committee member</strong>, 2025 American Society of Biomechanics Annual Meeting, Pittsburgh, PA</li>
+          <li><strong>Graduate research mentor</strong>, International Graduate Mentors Program, UIUC, 2024: mentored two visiting scholars in research methods and lab procedures</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Memberships</h3>
+        <ul class="plain">
+          <li>American Congress of Rehabilitation Medicine (ACRM) <span class="muted">· 2024 –</span></li>
+          <li>American College of Sports Medicine (ACSM) <span class="muted">· 2025 –</span></li>
+          <li>Iranian Medical Council <span class="muted">· 2020 –</span></li>
+          <li>Iranian Physiotherapy Association <span class="muted">· 2018 –</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Other research roles</h3>
+        <ul class="plain">
+          <li><strong>Research Assistant</strong>, EISA Project, HK, UIUC, Summer 2026: demographic analysis, literature reviews, and Qualtrics surveys for an assessment tool study</li>
+          <li><strong>Student investigator</strong>, chronic low back pain trial comparing motor imagery and bridging exercise, including IRB materials</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLINICAL & SKILLS ============ -->
+<section id="clinical" class="section alt">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2>Clinical Practice &amp; Skills</h2>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h3 class="card-title">Licensed physiotherapist, Iran <span class="muted">· 2019 – 2023</span></h3>
+        <ul class="plain">
+          <li>Home Visit Startup <span class="muted">· 2020 – 2023</span></li>
+          <li>Shadanfar Physiotherapy Clinic <span class="muted">· 2021 – 2023</span></li>
+          <li>Kiana Physiotherapy Clinic <span class="muted">· 2019 – 2021</span></li>
+        </ul>
+        <p class="card-text">Evaluated and treated patients with electrotherapy, manual therapy, dry needling, acupuncture, therapeutic taping, and exercise therapy. Physical Therapy License, Iranian Medical Council, 2020 – present.</p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Skills</h3>
+        <div class="skill-row"><span class="skill-label">Research</span><div class="chips-static"><span>fNIRS</span><span>Surface EMG</span><span>Laser Doppler flowmetry</span><span>Nerve conduction</span><span>Wavelet coherence</span><span>Human-subject research</span></div></div>
+        <div class="skill-row"><span class="skill-label">Clinical</span><div class="chips-static"><span>Manual therapy</span><span>Dry needling</span><span>Acupuncture</span><span>Electrotherapy</span><span>Exercise therapy</span><span>Manual muscle testing</span></div></div>
+        <div class="skill-row"><span class="skill-label">Software</span><div class="chips-static"><span>MATLAB</span><span>Python</span><span>R</span><span>Qualtrics</span></div></div>
+        <div class="skill-row"><span class="skill-label">Languages</span><div class="chips-static"><span>English</span><span>Persian (native)</span><span>Azeri (native)</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-name">Mansoureh Samadi, PT</div>
+      <div class="footer-sub">Department of Health and Kinesiology · University of Illinois Urbana-Champaign</div>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:msamadi2@illinois.edu">msamadi2@illinois.edu</a>
+      <a href="https://scholar.google.com/citations?user=0OcpYe4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
+      <a href="https://www.linkedin.com/in/mansoureh-samadi-93628320b/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://orcid.org/0000-0002-9402-3822" target="_blank" rel="noopener">ORCID</a>
+    </div>
+  </div>
+  <div class="footer-copy">© <span id="year">2026</span> Mansoureh Samadi · Last updated December 2026</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>
