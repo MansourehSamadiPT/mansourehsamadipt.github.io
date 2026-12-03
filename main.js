@@ -100,8 +100,8 @@
     { id: 'brain', x: 200, y: 50, side: 'left', topic: 'pain', wave: 'nirs',
       region: 'Brain', title: 'Motor imagery as central pain modulation',
       status: 'Dissertation · in progress',
-      summary: 'Can imagining movement change chronic low back pain? My dissertation compares this central route (motor imagery) with a peripheral one (bridging exercise), using fNIRS to follow cortical hemodynamics. It builds on my earlier review of mental practice for neck pain.',
-      methods: ['fNIRS', 'Motor imagery'], pubs: ['p8'] },
+      summary: 'Can imagining movement change chronic low back pain? My dissertation compares this central route (motor imagery) with a peripheral one (bridging exercise), using fNIRS over the prefrontal cortex. My hypothesis paper proposes that coupling between prefrontal and lumbar muscle signals could show which route relieves pain.',
+      methods: ['fNIRS', 'Motor imagery', 'fNIRS-EMG coupling'], pubs: ['r1', 'p8'] },
     { id: 'jaw', x: 221, y: 93, side: 'right', topic: 'pain', wave: 'us',
       region: 'Jaw', title: 'Masticatory muscles in TMD',
       summary: 'How reliable are ultrasound measurements of the jaw muscles in people with and without temporomandibular disorders?',
@@ -122,7 +122,7 @@
       region: 'Lower back', title: 'Chronic low back pain: bridging vs. motor imagery',
       status: 'Dissertation · in progress',
       summary: 'The peripheral arm of my dissertation: bridging exercise for chronic low back pain, measured with surface EMG and fNIRS. I also contribute to a study of back muscle function and back pain after spinal surgery.',
-      methods: ['Surface EMG', 'fNIRS', 'Bridging exercise'], pubs: [] },
+      methods: ['Surface EMG', 'fNIRS', 'Bridging exercise'], pubs: ['r1'] },
     { id: 'forearm', x: 297, y: 316, side: 'right', topic: 'neuro', wave: 'emg',
       region: 'Forearm & hand', title: 'Handgrip exercise and neuromuscular fatigue',
       summary: 'How do the mode, intensity, and duration of handgrip contractions change muscle fatigue, intermuscular coordination, and blood pressure, including in young adults with cerebral palsy?',
@@ -130,11 +130,11 @@
     { id: 'calf', x: 149, y: 534, side: 'left', topic: 'cupping', wave: 'nirs',
       region: 'Lower leg muscle', title: 'Cupping therapy and muscle hemodynamics',
       summary: 'What does cupping do to the muscle underneath? We track oxy- and deoxyhemoglobin with near-infrared spectroscopy, for example in the gastrocnemius under different negative pressures, and analyse the signals with wavelet coherence, complexity, and fractal methods.',
-      methods: ['NIRS', 'Wavelet phase coherence', 'Fractal & complexity analysis'], pubs: ['p6', 'p7', 'p2', 'r2'] },
+      methods: ['NIRS', 'Wavelet phase coherence', 'Fractal & complexity analysis'], pubs: ['p6', 'p7', 'p2', 'r3'] },
     { id: 'ai', x: 352, y: 108, side: 'left', topic: 'ai', wave: 'ai', node: true,
       region: 'Clinic', title: 'Large language models in physiotherapy',
       summary: 'A practice-oriented perspective on how large language models can be applied in physiotherapy, organized around concrete clinical scenarios.',
-      methods: ['Scenario-based framework', 'LLMs'], pubs: ['r1'] }
+      methods: ['Scenario-based framework', 'LLMs'], pubs: ['r2'] }
   ];
 
   const fig = $('#atlasFigure'), panel = $('#atlasPanel');
