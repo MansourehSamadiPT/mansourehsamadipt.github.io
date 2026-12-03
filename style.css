@@ -341,8 +341,8 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 
 
 /* ===== Research atlas ===== */
-:root { --purple: #7c4ddb; --purple-bg: #f2ecff; --figure-a: #e3e9f5; --figure-b: #cfd9ec; --grid: rgba(216, 70, 31, .07); --hint: rgba(19, 41, 75, .16); }
-[data-theme="dark"] { --purple: #b597ff; --purple-bg: #2a2147; --figure-a: #25335a; --figure-b: #1c2846; --grid: rgba(255, 138, 99, .06); --hint: rgba(231, 236, 246, .14); }
+:root { --purple: #7c4ddb; --purple-bg: #f2ecff; --skin-a: #f1f4fa; --skin-b: #e2e8f3; --skin-c: #c9d3e6; --muscle: rgba(19, 41, 75, .16); --xray: rgba(216, 70, 31, .38); --grid: rgba(216, 70, 31, .07); --hint: rgba(19, 41, 75, .16); }
+[data-theme="dark"] { --purple: #b597ff; --purple-bg: #2a2147; --skin-a: #2b3a62; --skin-b: #233257; --skin-c: #1a2747; --muscle: rgba(231, 236, 246, .14); --xray: rgba(255, 138, 99, .45); --grid: rgba(255, 138, 99, .06); --hint: rgba(231, 236, 246, .14); }
 .atlas {
   display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 1.5rem;
   background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
@@ -355,9 +355,10 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 .atlas-figure { position: relative; width: 100%; aspect-ratio: 400 / 640; border-radius: 12px; overflow: hidden; background: var(--bg); }
 .body-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .grid-line { stroke: var(--grid); stroke-width: 1; }
-.body-stop-a { stop-color: var(--figure-a); }
-.body-stop-b { stop-color: var(--figure-b); }
-.body-hint { fill: none; stroke: var(--hint); stroke-width: 2; stroke-linecap: round; }
+.skin-a { stop-color: var(--skin-a); } .skin-b { stop-color: var(--skin-b); } .skin-c { stop-color: var(--skin-c); }
+.floor-shadow { fill: var(--ink); opacity: .07; }
+.muscle-lines { fill: none; stroke: var(--muscle); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.xray { fill: none; stroke: var(--xray); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 3 2.5; }
 .ai-link { fill: none; stroke: var(--purple); stroke-width: 1.5; stroke-dasharray: 4 5; opacity: .5; animation: dash 1.6s linear infinite; }
 @keyframes dash { to { stroke-dashoffset: -18; } }
 

@@ -202,45 +202,66 @@
               <pattern id="ecgGrid" width="20" height="20" patternUnits="userSpaceOnUse">
                 <path d="M20 0H0V20" fill="none" class="grid-line"/>
               </pattern>
-              <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" class="body-stop-a"/>
-                <stop offset="1" class="body-stop-b"/>
+              <linearGradient id="skinGrad" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="330" y2="0">
+                <stop offset="0" class="skin-a"/>
+                <stop offset=".55" class="skin-b"/>
+                <stop offset="1" class="skin-c"/>
               </linearGradient>
+              <radialGradient id="bodyGlow" cx="50%" cy="45%" r="55%">
+                <stop offset="0" class="glow-a"/>
+                <stop offset="1" class="glow-b"/>
+              </radialGradient>
+              <filter id="softShadow" x="-20%" y="-10%" width="140%" height="120%">
+                <feDropShadow dx="0" dy="6" stdDeviation="8" flood-opacity=".18"/>
+              </filter>
+              <!-- right half of the body; the left half is the same shape mirrored -->
+              <path id="halfBody" d="M198,22 L200,22 C219,22 231,37 231,58 C231,74 228,86 222,95 C219,100 216,104 215,110 L215,122 C222,130 240,134 258,140 C274,145 284,156 285,176 C286,196 290,220 293,242 C295,256 297,266 300,276 C305,298 310,322 313,344 C316,356 321,370 322,386 C323,398 316,408 309,405 C303,402 301,392 300,382 C299,372 300,360 298,350 C293,326 284,302 280,282 C277,268 274,256 270,242 C267,228 265,214 262,204 C262,232 260,262 255,290 C253,305 260,325 265,345 C270,370 270,400 266,430 C263,452 258,470 257,486 C256,500 263,515 263,535 C263,560 254,580 251,596 C252,606 262,612 266,618 C268,624 262,627 254,627 L226,627 C221,626 222,618 226,610 C229,600 230,590 228,578 C224,555 222,535 222,515 C222,500 219,490 219,480 C218,460 214,430 210,405 C207,390 204,378 200,372 L198,372 Z"/>
+              <!-- surface anatomy, right half -->
+              <g id="halfMuscles">
+                <path d="M206,132 C225,134 242,136 258,142"/>
+                <path d="M202,152 C222,149 248,160 262,190"/>
+                <path d="M204,200 C225,207 248,205 261,195"/>
+                <path d="M262,150 C270,170 272,186 276,202"/>
+                <path d="M274,208 C280,226 284,242 288,260"/>
+                <path d="M286,292 C294,312 300,330 305,345"/>
+                <path d="M244,214 l12,5 M246,228 l11,5 M247,242 l10,4"/>
+                <path d="M228,210 C233,250 231,292 226,330"/>
+                <path d="M201,234 C211,233 219,234 227,236 M201,260 C211,259 219,260 228,262 M201,286 C211,285 219,286 228,288"/>
+                <path d="M252,318 C240,345 222,360 206,368"/>
+                <path d="M258,382 C253,420 246,450 239,470"/>
+                <path d="M214,402 C221,430 229,455 235,472"/>
+                <ellipse cx="238" cy="487" rx="9" ry="11"/>
+                <path d="M235,505 C238,540 238,570 236,590"/>
+                <path d="M258,515 C256,535 252,550 246,562"/>
+              </g>
             </defs>
             <rect width="400" height="640" fill="url(#ecgGrid)" class="grid-bg"/>
-            <g class="body" fill="url(#bodyGrad)" stroke="url(#bodyGrad)" stroke-linecap="round" stroke-linejoin="round">
-              <!-- legs -->
-              <path d="M172 372 L164 500" stroke-width="44"/>
-              <path d="M164 500 L160 598" stroke-width="32"/>
-              <path d="M228 372 L236 500" stroke-width="44"/>
-              <path d="M236 500 L240 598" stroke-width="32"/>
-              <ellipse cx="152" cy="616" rx="24" ry="10" stroke="none"/>
-              <ellipse cx="248" cy="616" rx="24" ry="10" stroke="none"/>
-              <!-- arms -->
-              <path d="M136 166 L110 274" stroke-width="30"/>
-              <path d="M110 274 L94 372" stroke-width="25"/>
-              <path d="M264 166 L290 274" stroke-width="30"/>
-              <path d="M290 274 L306 372" stroke-width="25"/>
-              <circle cx="90" cy="394" r="15" stroke="none"/>
-              <circle cx="310" cy="394" r="15" stroke="none"/>
-              <!-- torso -->
-              <path stroke="none" d="M142 146 Q200 134 258 146 Q284 154 282 192 L268 296 Q262 326 260 348 L266 384 Q200 404 134 384 L140 348 Q138 326 132 296 L118 192 Q116 154 142 146 Z"/>
-              <!-- neck + head -->
-              <rect x="185" y="104" width="30" height="44" rx="12" stroke="none"/>
-              <ellipse cx="200" cy="68" rx="38" ry="46" stroke="none"/>
+            <ellipse cx="200" cy="628" rx="92" ry="9" class="floor-shadow"/>
+            <g filter="url(#softShadow)">
+              <g fill="url(#skinGrad)">
+                <use href="#halfBody"/>
+                <use href="#halfBody" transform="translate(400,0) scale(-1,1)"/>
+              </g>
             </g>
-            <!-- anatomical hints -->
-            <g class="body-hint">
-              <path d="M178 50 Q186 34 200 40 Q214 32 222 48 Q232 58 222 70 Q212 78 200 72 Q188 80 178 70 Q168 60 178 50 Z"/>
-              <path d="M200 40 L200 72"/>
-              <path d="M200 152 L200 376" stroke-dasharray="3 7" stroke-width="3"/>
-              <path d="M152 520 Q160 548 158 580" />
-              <path d="M248 520 Q240 548 242 580" />
-              <path d="M96 300 Q100 330 98 360" />
-              <path d="M304 300 Q300 330 302 360" />
+            <g class="muscle-lines">
+              <use href="#halfMuscles"/>
+              <use href="#halfMuscles" transform="translate(400,0) scale(-1,1)"/>
+              <path d="M200,206 L200,332"/>
+              <ellipse cx="200" cy="318" rx="2" ry="2.5"/>
+            </g>
+            <!-- x-ray layers: brain, lumbar spine, gastrocnemius -->
+            <g class="xray">
+              <path d="M178,46 C180,32 192,28 200,32 C208,26 222,32 223,46 C230,52 228,66 220,70 C214,76 206,74 200,72 C194,76 184,76 179,70 C170,64 171,52 178,46 Z"/>
+              <path d="M200,32 L200,72 M184,44 C190,48 188,56 194,58 M216,44 C210,48 212,56 206,58 M182,62 C188,60 192,66 196,64 M218,62 C212,60 208,66 204,64"/>
+              <rect x="189" y="292" width="22" height="10" rx="3"/>
+              <rect x="188" y="305" width="24" height="10" rx="3"/>
+              <rect x="187" y="318" width="26" height="11" rx="3"/>
+              <rect x="186" y="332" width="28" height="11" rx="3"/>
+              <rect x="186" y="346" width="28" height="11" rx="3"/>
+              <path d="M144,506 C134,522 136,548 148,560 C154,548 156,524 152,506 Z M156,506 C164,520 164,546 156,562 C150,548 150,522 156,506 Z"/>
             </g>
             <!-- link from AI node -->
-            <path class="ai-link" d="M338 118 Q300 150 238 92"/>
+            <path class="ai-link" d="M338,112 Q292,86 236,66"/>
           </svg>
           <!-- hotspots are injected by main.js -->
         </div>
