@@ -1,14 +1,14 @@
 /* ===== Tokens ===== */
 :root {
-  --ink: #1f3a2b;
-  --ink-light: #3b5446;
-  --ink-muted: #687b6d;
-  --bg: #f1f5ee;
-  --bg-alt: #e3ecdd;
-  --surface: #ffffff;
-  --border: #d3dfcc;
-  --accent: #3f7a45;
-  --accent-bg: #e2efdf;
+  --ink: #1d4330;
+  --ink-light: #36513f;
+  --ink-muted: #5f7766;
+  --bg: #e6efdf;
+  --bg-alt: #d6e5cc;
+  --surface: #fbfdf8;
+  --border: #c4d8b8;
+  --accent: #3b7a42;
+  --accent-bg: #d5e8cf;
   --accent-dark: #2c5a32;
   --orange: #9a5136;
   --orange-bg: #f4e7e0;
@@ -342,7 +342,7 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 
 
 /* ===== Research atlas ===== */
-:root { --purple: #6b5b95; --purple-bg: #ebe7f2; --skin-a: #f7faf4; --skin-b: #e3eedd; --skin-c: #c3d8b9; --muscle: rgba(31, 58, 43, .18); --xray: rgba(154, 81, 54, .45); --grid: rgba(63, 122, 69, .07); --hint: rgba(31, 58, 43, .16); }
+:root { --purple: #6b5b95; --purple-bg: #ebe7f2; --skin-a: #f4f9f0; --skin-b: #dcebd3; --skin-c: #b5cfa8; --muscle: rgba(31, 58, 43, .18); --xray: rgba(154, 81, 54, .45); --grid: rgba(63, 122, 69, .07); --hint: rgba(31, 58, 43, .16); }
 [data-theme="dark"] { --purple: #c3b5e6; --purple-bg: #2d2a45; --skin-a: #2b4d35; --skin-b: #22402c; --skin-c: #1a3523; --muscle: rgba(232, 240, 228, .15); --xray: rgba(224, 160, 128, .5); --grid: rgba(143, 201, 138, .06); --hint: rgba(232, 240, 228, .14); }
 .atlas {
   display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 1.5rem;
@@ -488,11 +488,13 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 .hero-text h1 em { font-weight: 500; }
 .section-head h2 { font-weight: 600; font-size: 1.85rem; }
 .nav-logo { font-weight: 600; }
-.footer { background: #1f3a2b; color: #eef4ea; }
+.footer { background: #1d4330; color: #eef4ea; }
 
 
 /* sage green accents */
-.hero { background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg) 70%); }
+.hero { background: linear-gradient(180deg, #cfe2c4 0%, var(--bg) 75%); }
+[data-theme="dark"] .hero { background: linear-gradient(180deg, #1d3a27 0%, var(--bg) 75%); }
+nav { background: color-mix(in srgb, var(--bg-alt) 88%, transparent); }
 .social-pill.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .social-pill.primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
 [data-theme="dark"] .social-pill.primary, [data-theme="dark"] .social-pill.primary:hover { color: #13221a; }
