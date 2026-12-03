@@ -437,6 +437,22 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
   .hot .hot-label { display: none; }
 }
 
+
+/* featured presentation */
+.pres-feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 1.4rem; padding: 0; overflow: hidden; }
+.pres-feature:hover { transform: none; }
+.pf-photo { display: block; position: relative; min-height: 100%; overflow: hidden; }
+.pf-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; display: block; transition: transform .5s ease; aspect-ratio: 4 / 3; }
+.pres-feature:hover .pf-photo img { transform: scale(1.03); }
+.pf-body { padding: 1.3rem 1.4rem 1.3rem 0; display: flex; flex-direction: column; }
+.pf-body h3 { font-size: 1.1rem; }
+.pf-text { font-size: .88rem; color: var(--ink-light); margin-top: .7rem; line-height: 1.6; }
+.pf-links { display: flex; gap: .5rem; margin-top: auto; padding-top: 1rem; }
+@media (max-width: 760px) {
+  .pres-feature { grid-template-columns: 1fr; gap: 0; }
+  .pf-body { padding: 1.1rem 1.2rem; }
+}
+
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
   .nav-links { display: none; }
