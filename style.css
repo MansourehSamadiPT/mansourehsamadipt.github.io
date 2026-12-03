@@ -1,42 +1,42 @@
 /* ===== Tokens ===== */
 :root {
-  --ink: #13294b;
-  --ink-light: #2d4168;
-  --ink-muted: #5d6b86;
-  --bg: #f8f9fc;
-  --bg-alt: #eef1f7;
+  --ink: #003135;
+  --ink-light: #1f4a4e;
+  --ink-muted: #557477;
+  --bg: #f3f8f9;
+  --bg-alt: #e5f1f3;
   --surface: #ffffff;
-  --border: #dde2ec;
-  --accent: #1d5bd8;
-  --accent-bg: #ecf2ff;
-  --accent-dark: #123f9c;
-  --orange: #d8461f;
-  --orange-bg: #fff1eb;
-  --teal: #0b7a8c;
-  --teal-bg: #e8f8fa;
-  --shadow-sm: 0 1px 3px rgba(19, 41, 75, .06);
-  --shadow-md: 0 4px 16px rgba(19, 41, 75, .08);
-  --shadow-lg: 0 10px 32px rgba(19, 41, 75, .12);
+  --border: #cfe2e5;
+  --accent: #024950;
+  --accent-bg: #e0eef0;
+  --accent-dark: #003135;
+  --orange: #964734;
+  --orange-bg: #f7ece8;
+  --teal: #0a7f88;
+  --teal-bg: #ddf2f4;
+  --shadow-sm: 0 1px 3px rgba(0, 49, 53, .07);
+  --shadow-md: 0 4px 16px rgba(0, 49, 53, .09);
+  --shadow-lg: 0 10px 32px rgba(0, 49, 53, .13);
   --radius: 12px;
   --font: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
   --maxw: 1000px;
 }
 [data-theme="dark"] {
-  --ink: #e7ecf6;
-  --ink-light: #c5cee0;
-  --ink-muted: #8f9bb5;
-  --bg: #0d1424;
-  --bg-alt: #121b2f;
-  --surface: #17213a;
-  --border: #26324d;
-  --accent: #7aa5ff;
-  --accent-bg: #1a2a4d;
-  --accent-dark: #a9c3ff;
-  --orange: #ff8a63;
-  --orange-bg: #3a2119;
-  --teal: #4fd1e3;
-  --teal-bg: #11333a;
+  --ink: #e4f2f4;
+  --ink-light: #b6d3d8;
+  --ink-muted: #7fa2a7;
+  --bg: #001f23;
+  --bg-alt: #00272c;
+  --surface: #003135;
+  --border: #0f4b52;
+  --accent: #6fd3db;
+  --accent-bg: #024950;
+  --accent-dark: #afdde5;
+  --orange: #e08f74;
+  --orange-bg: #3b221b;
+  --teal: #3cc3cc;
+  --teal-bg: #06434a;
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, .3);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, .3);
   --shadow-lg: 0 10px 32px rgba(0, 0, 0, .4);
@@ -119,7 +119,7 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
   font-weight: 800; font-size: clamp(1.9rem, 3.6vw, 2.5rem); line-height: 1.12;
   letter-spacing: -.035em; margin-bottom: 1rem;
 }
-.hero-text h1 em { font-style: italic; font-weight: 600; color: var(--accent); }
+.hero-text h1 em { font-style: italic; font-weight: 600; color: var(--teal); }
 .hero-subtitle { color: var(--ink-light); font-size: .98rem; line-height: 1.72; margin-bottom: 1.25rem; max-width: 640px; }
 .hero-subtitle p + p { margin-top: .75rem; }
 .hero-subtitle strong { color: var(--ink); font-weight: 600; }
@@ -239,7 +239,7 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
   border-left: 4px solid var(--border);
 }
 .pub[data-topic="pain"] { border-left-color: var(--orange); }
-.pub[data-topic="cupping"] { border-left-color: var(--teal); }
+.pub[data-topic="cupping"] { border-left-color: #0fa4af; }
 .pub[data-topic="neuro"] { border-left-color: var(--accent); }
 .pub[data-topic="ai"] { border-left-color: #8b5cf6; }
 .pub:hover { box-shadow: var(--shadow-md); }
@@ -320,7 +320,7 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 
 /* ===== Footer ===== */
 .footer { background: var(--ink); color: var(--bg); padding: 2.5rem 2rem 1.5rem; }
-[data-theme="dark"] .footer { background: #070c17; color: var(--ink); }
+[data-theme="dark"] .footer { background: #001619; color: var(--ink); }
 .footer-inner { max-width: var(--maxw); margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem; align-items: center; }
 .footer-name { font-weight: 800; font-size: 1.1rem; }
 .footer-sub { font-size: .85rem; opacity: .7; }
@@ -341,8 +341,8 @@ nav.scrolled { box-shadow: var(--shadow-sm); }
 
 
 /* ===== Research atlas ===== */
-:root { --purple: #7c4ddb; --purple-bg: #f2ecff; --skin-a: #f1f4fa; --skin-b: #e2e8f3; --skin-c: #c9d3e6; --muscle: rgba(19, 41, 75, .16); --xray: rgba(216, 70, 31, .38); --grid: rgba(216, 70, 31, .07); --hint: rgba(19, 41, 75, .16); }
-[data-theme="dark"] { --purple: #b597ff; --purple-bg: #2a2147; --skin-a: #2b3a62; --skin-b: #233257; --skin-c: #1a2747; --muscle: rgba(231, 236, 246, .14); --xray: rgba(255, 138, 99, .45); --grid: rgba(255, 138, 99, .06); --hint: rgba(231, 236, 246, .14); }
+:root { --purple: #6b5b95; --purple-bg: #efecf6; --skin-a: #f2f9fa; --skin-b: #dcedf0; --skin-c: #afdde5; --muscle: rgba(0, 49, 53, .17); --xray: rgba(150, 71, 52, .45); --grid: rgba(2, 73, 80, .06); --hint: rgba(0, 49, 53, .16); }
+[data-theme="dark"] { --purple: #b7a8e0; --purple-bg: #2b2945; --skin-a: #0b4a51; --skin-b: #063e44; --skin-c: #023338; --muscle: rgba(228, 242, 244, .14); --xray: rgba(224, 143, 116, .5); --grid: rgba(15, 164, 175, .07); --hint: rgba(228, 242, 244, .14); }
 .atlas {
   display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 1.5rem;
   background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
