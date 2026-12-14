@@ -134,7 +134,7 @@
     { id: 'ai', x: 352, y: 108, side: 'left', topic: 'ai', wave: 'ai', node: true,
       region: 'Clinic', title: 'Large language models in physiotherapy',
       summary: 'A practice-oriented perspective on how large language models can be applied in physiotherapy, organized around concrete clinical scenarios.',
-      methods: ['Scenario-based framework', 'LLMs'], pubs: ['r2'] }
+      methods: ['Scenario-based framework', 'LLMs', 'Patient safety'], pubs: ['r2', 'r4'] }
   ];
 
   const fig = $('#atlasFigure'), panel = $('#atlasPanel');
@@ -203,6 +203,14 @@
     });
     select(REGIONS.findIndex(r => r.id === 'calf'));
   }
+
+  // Cite buttons: copy the citation to the clipboard
+  $$('.cite-btn').forEach(b => b.addEventListener('click', async () => {
+    const text = b.dataset.cite;
+    try { await navigator.clipboard.writeText(text); }
+    catch (e) { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+    const old = b.textContent; b.textContent = 'Copied'; setTimeout(() => { b.textContent = old; }, 1600);
+  }));
 
   // Reveal on scroll
   const items = $$('.section-head, .theme-card, .pub, .pres-card, .course, .tl-item, .card, .news-list li');

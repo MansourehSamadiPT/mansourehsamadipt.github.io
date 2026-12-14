@@ -536,6 +536,9 @@ nav { background: color-mix(in srgb, var(--bg) 90%, transparent); }
 .ms-slide img { width: 120px; border-radius: 6px; display: block; }
 .ms-slide:hover { border-color: var(--accent); color: var(--accent); }
 
+.cite-btn { background: transparent; cursor: pointer; font: inherit; font-family: var(--mono); font-size: .74rem; font-weight: 700; }
+.pub-links { display: flex; gap: .35rem; flex-wrap: wrap; }
+
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
   .nav-links { display: none; }
